@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal code to reproduce
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Traceback or logs
+      description: >
+        Enable `logging.basicConfig(level=logging.DEBUG)` to see session and
+        proxy decisions. Remove proxy credentials.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `pip show brave-client shardx`, and your OS.
+    validations:
+      required: true
+  - type: dropdown
+    id: headless
+    attributes:
+      label: Browser mode
+      options: [headless (default), headed]
