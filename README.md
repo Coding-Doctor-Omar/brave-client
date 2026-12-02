@@ -41,7 +41,7 @@ started, so every call fails. The same request made from inside a real browser
 page succeeds. brave-client therefore runs every request as `fetch()` inside a
 [ShardX](https://pypi.org/project/shardx/) anti-detect browser.
 
-**How is this project built?** After diagnosing the root cause of the problem in `brave-api-python` and finding a solution, I used Claude AI to apply this solution to the package in a way that ensures the rest of the code is compatible. The exact prompt that was used is available [here](https://github.com/Coding-Doctor-Omar/brave-client/blob/main/PROMPT.md)
+**How is this project built?** After diagnosing the root cause of the problem in `brave-api-python` and finding a solution, I used Claude AI to apply this solution to the package in a way that ensures the rest of the code is compatible. The exact prompt that was used is available [here](https://github.com/Coding-Doctor-Omar/brave-client/blob/main/PROMPT.md).
 
 For the full documentation, check the original `brave-api-python` [docs](https://brave-api.readthedocs.io/).
 

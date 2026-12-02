@@ -7,7 +7,7 @@ The exact prompt that was used to build this implementation is shown below:
 Install the `brave-api-python` package via `pip install brave-api-python`, inspect its code base, and replace its existing client with this implementation (but make it fit the package style) via explicit `await session.__aenter__()` and `await session.__aexit__()` inside the classes:
 
 
-```python
+```
 from patchright.async_api import Route
 from shardx import ShardX
 import asyncio
